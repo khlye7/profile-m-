@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Mirians Personal Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EAF4FF;
+    color: #34495E;
+}
+
+header {
+    background: #B8D8F8;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #345D85;
+}
+
+header p {
+    margin-top: 8px;
+    color: #496E91;
+}
+
+nav {
+    text-align: center;
+    padding: 18px;
+    background: #FFFFFF;
+}
+
+nav a {
+    text-decoration: none;
+    color: #659ACB;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #345D85;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #659ACB;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.8;
+    color: #536B80;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #659ACB;
+    margin: 40px 0 25px;
+    font-size: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(101,154,203,0.12);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #659ACB;
+    margin-bottom: 14px;
+}
+
+.card p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.pet {
+    background: #D6E9FC;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.pet h2 {
+    color: #416F9D;
+    margin-bottom: 15px;
+}
+
+.pet p {
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 28px;
+    background: #B8D8F8;
+    color: #345D85;
+    margin-top: 45px;
+}
+
+@media(max-width: 500px) {
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Personal Profile ♡</h1>
+    <p>A little introduction about me</p>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#dreams">My Dreams</a>
+    <a href="#favorites">My Favorites</a>
+    <a href="#pet">My Pet</a>
+</nav>
+
+<section class="hero" id="about">
+    <h2>Get to Know Me!</h2>
+    <p>
+        Everyone has their own story, dreams, and things that make
+        them happy. Here's a little look into my life, my interests,
+        and the things that mean the most to me.
+    </p>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title" id="dreams">My Dreams & Goals</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Dream Car</h3>
+            <p>My dream car is a Porsche. It's definitely one of my biggest dream purchases!</p>
+        </div>
+
+        <div class="card">
+            <h3>Future Career</h3>
+            <p>In five years, I see myself becoming a corporate lawyer and finishing law school.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="favorites">A Little About Me</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Sleep Schedule</h3>
+            <p>My bedtime is never really the same. Sometimes I'm up very late, and other times I'm asleep early, even on school nights.</p>
+        </div>
+
+        <div class="card">
+            <h3>What Makes Me Happy</h3>
+            <p>My friends make me happy, and spending time with my family and pet means a lot to me.</p>
+        </div>
+
+        <div class="card">
+            <h3>Three Things I Couldn't Live Without</h3>
+            <p>My friends, my family, and my cat Pudding. They are three important parts of my life.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="pet">Meet My Pet!</h2>
+
+    <div class="pet">
+        <h2>Meet Pudding ♡</h2>
+        <p>
+            Pudding is my onyear old cat. She's feisty and has
+            a personality of her own! She's a special part of my family.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Made with ♡ | A little bit about Mirian </p>
+</footer>
+
+</body>
+</html>
